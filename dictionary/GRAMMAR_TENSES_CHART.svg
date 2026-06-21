@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="760" viewBox="0 0 1040 760" font-family="Nunito, Arial, sans-serif">
+<rect width="1040" height="760" rx="0" fill="#131f24"/>
+<text x="24" y="52" fill="#ffffff" font-size="34" font-weight="800">Времена · Tenses</text>
+<text x="24" y="78" fill="#94a6af" font-size="17" font-weight="700">Глагол work · Past / Present / Future</text>
+<rect x="239.0" y="92" width="250.66666666666669" height="40" rx="11" fill="#1b272e"/>
+<text x="364.33333333333337" y="120" fill="#cfd8dd" font-size="19" font-weight="800" text-anchor="middle">Past</text>
+<rect x="499.6666666666667" y="92" width="250.66666666666669" height="40" rx="11" fill="#1b272e"/>
+<text x="625.0" y="120" fill="#cfd8dd" font-size="19" font-weight="800" text-anchor="middle">Present</text>
+<rect x="760.3333333333334" y="92" width="250.66666666666669" height="40" rx="11" fill="#1b272e"/>
+<text x="885.6666666666667" y="120" fill="#cfd8dd" font-size="19" font-weight="800" text-anchor="middle">Future</text>
+<rect x="24" y="145.0" width="200" height="139.0" rx="13" fill="#1b272e" stroke="#1cb0f6" stroke-width="2"/>
+<circle cx="54" cy="214.5" r="16" fill="#1cb0f6"/>
+<text x="54" y="220.5" fill="#131f24" font-size="18" font-weight="900" text-anchor="middle">A</text>
+<text x="82" y="220.5" fill="#ffffff" font-size="20" font-weight="800">Simple</text>
+<rect x="239.0" y="145.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="256.0" y="208.5" fill="#1cb0f6" font-size="20" font-weight="800">V2</text>
+<text x="256.0" y="238.5" fill="#94a6af" font-size="16" font-weight="700">I worked</text>
+<rect x="499.6666666666667" y="145.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="516.6666666666667" y="208.5" fill="#1cb0f6" font-size="20" font-weight="800">V1 / Vs</text>
+<text x="516.6666666666667" y="238.5" fill="#94a6af" font-size="16" font-weight="700">I work · He works</text>
+<rect x="760.3333333333334" y="145.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="777.3333333333334" y="208.5" fill="#1cb0f6" font-size="20" font-weight="800">will + V1</text>
+<text x="777.3333333333334" y="238.5" fill="#94a6af" font-size="16" font-weight="700">I will work</text>
+<rect x="24" y="294.0" width="200" height="139.0" rx="13" fill="#1b272e" stroke="#ce82ff" stroke-width="2"/>
+<circle cx="54" cy="363.5" r="16" fill="#ce82ff"/>
+<text x="54" y="369.5" fill="#131f24" font-size="18" font-weight="900" text-anchor="middle">B</text>
+<text x="82" y="369.5" fill="#ffffff" font-size="20" font-weight="800">Continuous</text>
+<rect x="239.0" y="294.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="256.0" y="357.5" fill="#ce82ff" font-size="20" font-weight="800">was/were + V-ing</text>
+<text x="256.0" y="387.5" fill="#94a6af" font-size="16" font-weight="700">I was working</text>
+<rect x="499.6666666666667" y="294.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="516.6666666666667" y="357.5" fill="#ce82ff" font-size="20" font-weight="800">am/is/are + V-ing</text>
+<text x="516.6666666666667" y="387.5" fill="#94a6af" font-size="16" font-weight="700">I am working</text>
+<rect x="760.3333333333334" y="294.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="777.3333333333334" y="357.5" fill="#ce82ff" font-size="20" font-weight="800">will be + V-ing</text>
+<text x="777.3333333333334" y="387.5" fill="#94a6af" font-size="16" font-weight="700">I will be working</text>
+<rect x="24" y="443.0" width="200" height="139.0" rx="13" fill="#1b272e" stroke="#58cc02" stroke-width="2"/>
+<circle cx="54" cy="512.5" r="16" fill="#58cc02"/>
+<text x="54" y="518.5" fill="#131f24" font-size="18" font-weight="900" text-anchor="middle">C</text>
+<text x="82" y="518.5" fill="#ffffff" font-size="20" font-weight="800">Perfect</text>
+<rect x="239.0" y="443.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="256.0" y="506.5" fill="#58cc02" font-size="20" font-weight="800">had + V3</text>
+<text x="256.0" y="536.5" fill="#94a6af" font-size="16" font-weight="700">I had worked</text>
+<rect x="499.6666666666667" y="443.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="516.6666666666667" y="506.5" fill="#58cc02" font-size="20" font-weight="800">have/has + V3</text>
+<text x="516.6666666666667" y="536.5" fill="#94a6af" font-size="16" font-weight="700">I have worked</text>
+<rect x="760.3333333333334" y="443.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="777.3333333333334" y="506.5" fill="#58cc02" font-size="20" font-weight="800">will have + V3</text>
+<text x="777.3333333333334" y="536.5" fill="#94a6af" font-size="16" font-weight="700">I will have worked</text>
+<rect x="24" y="592.0" width="200" height="139.0" rx="13" fill="#1b272e" stroke="#ff9600" stroke-width="2"/>
+<circle cx="54" cy="661.5" r="16" fill="#ff9600"/>
+<text x="54" y="667.5" fill="#131f24" font-size="18" font-weight="900" text-anchor="middle">C</text>
+<text x="82" y="667.5" fill="#ffffff" font-size="20" font-weight="800">Perfect Cont.</text>
+<rect x="239.0" y="592.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="256.0" y="655.5" fill="#ff9600" font-size="20" font-weight="800">had been + V-ing</text>
+<text x="256.0" y="685.5" fill="#94a6af" font-size="16" font-weight="700">I had been working</text>
+<rect x="499.6666666666667" y="592.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="516.6666666666667" y="655.5" fill="#ff9600" font-size="20" font-weight="800">have/has been + V-ing</text>
+<text x="516.6666666666667" y="685.5" fill="#94a6af" font-size="16" font-weight="700">I have been working</text>
+<rect x="760.3333333333334" y="592.0" width="250.66666666666669" height="139.0" rx="13" fill="#202f36" stroke="#37464f" stroke-width="2"/>
+<text x="777.3333333333334" y="655.5" fill="#ff9600" font-size="20" font-weight="800">will have been + V-ing</text>
+<text x="777.3333333333334" y="685.5" fill="#94a6af" font-size="16" font-weight="700">I will have been working</text>
+</svg>
